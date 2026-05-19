@@ -60,7 +60,7 @@ function restarDelCarrito(e)
     // aca me fijo que si el carrito esta vacio no me lo quieran dejar en negativo
     if (carrito.length === 0 ){ alert (`el carrito ya esta vacío, me vas a romper el programa y voy a llorar`);
         return;}
-;
+
      
      // aca es donde nos fijamos que si ya estaba algo en el carrito le restamos 1 en cantidad
     let productoEncontrado = carrito.find(producto => producto.nombre === nombreDelProducto);
